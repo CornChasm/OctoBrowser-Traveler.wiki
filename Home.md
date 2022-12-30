@@ -2,13 +2,13 @@
 > Not sure if I'll implement anything after v0.4 but if I do then here's what the features will be
 
 ### v0.1
-* Functioning battle system
-### v0.2
 * Money system
-* Shop & Inventory
+* Shop & Inventory 
+### v0.2
+* Functioning battle system 
+* Leveling for characters
 ### v0.3
 * Different stages of encounters
-* Leveling for characters
 ### v0.4
 * Fixes & Improvements
 ### v0.5
@@ -16,3 +16,6 @@
   * Choosing characters during turns
   * Different amounts of enemies
   * Bosses
+### v0.6
+* Responsive web design
+  * Possibly a mobile port (unlikely) 
